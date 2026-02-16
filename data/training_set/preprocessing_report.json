@@ -1,0 +1,22 @@
+{
+  "status": "SUCCESS",
+  "timestamp": "2026-01-30T15:36:25.875054",
+  "input_samples": 688202,
+  "train_samples": 515594,
+  "val_samples": 85693,
+  "test_samples": 86915,
+  "features": [
+    "down_hole_pressure",
+    "slurry_flow",
+    "sand_rate",
+    "stage",
+    "pressure_delta",
+    "rate_delta",
+    "proppant_delta"
+  ],
+  "positive_rate": {
+    "train": 0.023126723739996975,
+    "val": 0.018904694665842017,
+    "test": 0.021043548294310533
+  }
+}
